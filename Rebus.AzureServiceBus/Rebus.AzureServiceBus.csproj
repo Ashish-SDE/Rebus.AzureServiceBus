@@ -17,7 +17,7 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="azure.identity" Version="1.21.0" />
-		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.1" />
+		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.2" />
 		<PackageReference Include="Rebus" Version="8.9.2" />
 	</ItemGroup>
 	<ItemGroup>
